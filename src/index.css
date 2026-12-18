@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/mona-sans/wdth.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Mona Sans Variable', sans-serif;
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --color-gauze: var(--gauze);
+    --color-iodine: var(--iodine);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    /* header band and the marker for favourites */
+    --gauze: #c4d4f0;
+    --iodine: #b5541c;
+    --background: #f5f7fc;
+    --foreground: #17213f;
+    --card: #ffffff;
+    --card-foreground: #17213f;
+    --popover: #ffffff;
+    --popover-foreground: #17213f;
+    --primary: #23376b;
+    --primary-foreground: #ffffff;
+    --secondary: #e3eaf7;
+    --secondary-foreground: #23376b;
+    --muted: #eaeff8;
+    --muted-foreground: #55607f;
+    --accent: #c4d4f0;
+    --accent-foreground: #17213f;
+    --destructive: #b3261e;
+    --border: #d5ddec;
+    --input: #b4bfd6;
+    --ring: #4e74b8;
+    --radius: 0.625rem;
+}
+
+.dark {
+    --gauze: #223063;
+    --iodine: #f0a36b;
+    --background: #111831;
+    --foreground: #e8edf9;
+    --card: #1a2344;
+    --card-foreground: #e8edf9;
+    --popover: #1f2a50;
+    --popover-foreground: #e8edf9;
+    --primary: #a9c1ec;
+    --primary-foreground: #131b38;
+    --secondary: #273360;
+    --secondary-foreground: #dbe5f8;
+    --muted: #222d56;
+    --muted-foreground: #a7b3d1;
+    --accent: #2c3d74;
+    --accent-foreground: #e8edf9;
+    --destructive: #ff8f85;
+    --border: #2f3b68;
+    --input: #4a5889;
+    --ring: #86a5dd;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
+
+/* Mona Sans has a width axis: page titles use the wide cut */
+@utility title-wide {
+  font-stretch: 118%;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
