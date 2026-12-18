@@ -1,0 +1,279 @@
+{
+  "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Mona Abdelrahman",
+      "specialty": "Cardiology",
+      "clinic": "Shebin El Kom",
+      "experienceYears": 14,
+      "image": "/doctors/1.svg",
+      "description": "Follows high blood pressure, palpitations and heart failure, and explains every test before ordering it.",
+      "workingDays": [
+        "Sat",
+        "Mon",
+        "Wed"
+      ],
+      "slots": [
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30",
+        "12:00"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Dr. Karim Shaheen",
+      "specialty": "Pediatrics",
+      "clinic": "Menouf",
+      "experienceYears": 9,
+      "image": "/doctors/2.svg",
+      "description": "Sees newborns to teenagers for vaccinations, growth checks and everyday childhood illness.",
+      "workingDays": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "16:00",
+        "16:30",
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Dr. Yasmin El Gohary",
+      "specialty": "Dermatology",
+      "clinic": "Shebin El Kom",
+      "experienceYears": 11,
+      "image": "/doctors/3.svg",
+      "description": "Treats acne, eczema and hair loss with routines that are simple enough to keep.",
+      "workingDays": [
+        "Sat",
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "13:00",
+        "13:30",
+        "14:00",
+        "14:30"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Dr. Tarek Mansour",
+      "specialty": "Orthopedics",
+      "clinic": "Quesna",
+      "experienceYears": 18,
+      "image": "/doctors/4.svg",
+      "description": "Works with knee, back and shoulder pain, and with sports injuries that need a plan back to training.",
+      "workingDays": [
+        "Mon",
+        "Wed"
+      ],
+      "slots": [
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30",
+        "19:00"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Dr. Heba Fathy",
+      "specialty": "Dentistry",
+      "clinic": "Ashmoun",
+      "experienceYears": 7,
+      "image": "/doctors/5.svg",
+      "description": "Does fillings, root canals and cleaning, and takes extra time with patients who fear the dentist.",
+      "workingDays": [
+        "Sat",
+        "Sun",
+        "Mon",
+        "Tue"
+      ],
+      "slots": [
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Dr. Omar Nasser",
+      "specialty": "Neurology",
+      "clinic": "Shebin El Kom",
+      "experienceYears": 16,
+      "image": "/doctors/6.svg",
+      "description": "Diagnoses migraine, epilepsy and nerve pain, and follows long term treatment.",
+      "workingDays": [
+        "Sun",
+        "Wed"
+      ],
+      "slots": [
+        "15:00",
+        "15:30",
+        "16:00",
+        "16:30"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Dr. Salma Hegazy",
+      "specialty": "Pediatrics",
+      "clinic": "Berket El Sab",
+      "experienceYears": 6,
+      "image": "/doctors/7.svg",
+      "description": "Supports parents with feeding, sleep and allergy questions in the first years.",
+      "workingDays": [
+        "Sat",
+        "Mon",
+        "Thu"
+      ],
+      "slots": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Dr. Ahmed Zaki",
+      "specialty": "Ophthalmology",
+      "clinic": "Menouf",
+      "experienceYears": 13,
+      "image": "/doctors/8.svg",
+      "description": "Checks eyesight, prescribes glasses and follows glaucoma and diabetic eye disease.",
+      "workingDays": [
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "slots": [
+        "12:00",
+        "12:30",
+        "13:00",
+        "13:30"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Dr. Nour Selim",
+      "specialty": "Dermatology",
+      "clinic": "Quesna",
+      "experienceYears": 5,
+      "image": "/doctors/9.svg",
+      "description": "Focuses on skin allergies, pigmentation and mole checks for all ages.",
+      "workingDays": [
+        "Sun",
+        "Mon",
+        "Wed"
+      ],
+      "slots": [
+        "18:00",
+        "18:30",
+        "19:00",
+        "19:30"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Dr. Mahmoud Refaat",
+      "specialty": "Cardiology",
+      "clinic": "Ashmoun",
+      "experienceYears": 22,
+      "image": "/doctors/10.svg",
+      "description": "Reads ECG and echo on the same visit and follows patients after heart procedures.",
+      "workingDays": [
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Dr. Rania Kamel",
+      "specialty": "Dentistry",
+      "clinic": "Shebin El Kom",
+      "experienceYears": 10,
+      "image": "/doctors/11.svg",
+      "description": "Fits braces and clear aligners for teenagers and adults, with monthly follow-up.",
+      "workingDays": [
+        "Sun",
+        "Tue",
+        "Thu"
+      ],
+      "slots": [
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Dr. Hossam Badawy",
+      "specialty": "Orthopedics",
+      "clinic": "Tala",
+      "experienceYears": 12,
+      "image": "/doctors/12.svg",
+      "description": "Treats fractures and joint stiffness, and plans physiotherapy after surgery.",
+      "workingDays": [
+        "Sat",
+        "Wed",
+        "Thu"
+      ],
+      "slots": [
+        "19:00",
+        "19:30",
+        "20:00",
+        "20:30"
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1",
+      "patientName": "Laila Hassan",
+      "email": "laila.hassan@example.com",
+      "phone": "01012345678",
+      "doctorId": "3",
+      "date": "2027-01-05",
+      "time": "13:30",
+      "note": "Follow-up on the last treatment."
+    },
+    {
+      "id": "a2",
+      "patientName": "Youssef Hassan",
+      "email": "laila.hassan@example.com",
+      "phone": "01012345678",
+      "doctorId": "7",
+      "date": "2027-01-14",
+      "time": "09:30",
+      "note": ""
+    },
+    {
+      "id": "a3",
+      "patientName": "Laila Hassan",
+      "email": "laila.hassan@example.com",
+      "phone": "01012345678",
+      "doctorId": "1",
+      "date": "2026-12-14",
+      "time": "11:00",
+      "note": "Bring the ECG from November."
+    }
+  ]
+}
