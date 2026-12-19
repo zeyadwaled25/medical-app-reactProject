@@ -1,7 +1,11 @@
+import { lazy } from 'react';
 import { createBrowserRouter } from 'react-router';
 import App from '@/App';
 import DoctorsPage from '@/pages/DoctorsPage';
 import NotFoundPage from '@/pages/NotFoundPage';
+
+// Code splitting: these pages are downloaded when they are opened for the first time
+const DoctorDetailsPage = lazy(() => import('@/pages/DoctorDetailsPage'));
 
 export const router = createBrowserRouter([
   {
@@ -10,6 +14,7 @@ export const router = createBrowserRouter([
     Component: App,
     children: [
       { index: true, Component: DoctorsPage },
+      { path: 'doctors/:id', Component: DoctorDetailsPage },
       { path: '*', Component: NotFoundPage },
     ],
   },
