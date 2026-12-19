@@ -1,5 +1,6 @@
 import { createBrowserRouter } from 'react-router';
 import App from '@/App';
+import DoctorsPage from '@/pages/DoctorsPage';
 import NotFoundPage from '@/pages/NotFoundPage';
 
 export const router = createBrowserRouter([
@@ -8,6 +9,7 @@ export const router = createBrowserRouter([
     path: '/',
     Component: App,
     children: [
+      { index: true, Component: DoctorsPage },
       { path: '*', Component: NotFoundPage },
     ],
   },
