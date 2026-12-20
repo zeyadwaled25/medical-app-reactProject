@@ -7,6 +7,7 @@ import NotFoundPage from '@/pages/NotFoundPage';
 // Code splitting: these pages are downloaded when they are opened for the first time
 const DoctorDetailsPage = lazy(() => import('@/pages/DoctorDetailsPage'));
 const BookAppointmentPage = lazy(() => import('@/pages/BookAppointmentPage'));
+const AppointmentsPage = lazy(() => import('@/pages/AppointmentsPage'));
 
 export const router = createBrowserRouter([
   {
@@ -17,6 +18,7 @@ export const router = createBrowserRouter([
       { index: true, Component: DoctorsPage },
       { path: 'doctors/:id', Component: DoctorDetailsPage },
       { path: 'book', Component: BookAppointmentPage }, // optional: /book?doctorId=3
+      { path: 'appointments', Component: AppointmentsPage },
       { path: '*', Component: NotFoundPage },
     ],
   },
