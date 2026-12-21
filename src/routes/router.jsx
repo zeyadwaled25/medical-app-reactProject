@@ -9,6 +9,7 @@ const DoctorDetailsPage = lazy(() => import('@/pages/DoctorDetailsPage'));
 const BookAppointmentPage = lazy(() => import('@/pages/BookAppointmentPage'));
 const AppointmentsPage = lazy(() => import('@/pages/AppointmentsPage'));
 const EditAppointmentPage = lazy(() => import('@/pages/EditAppointmentPage'));
+const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
 
 export const router = createBrowserRouter([
   {
@@ -21,6 +22,7 @@ export const router = createBrowserRouter([
       { path: 'book', Component: BookAppointmentPage }, // optional: /book?doctorId=3
       { path: 'appointments', Component: AppointmentsPage },
       { path: 'appointments/:id/edit', Component: EditAppointmentPage },
+      { path: 'profile', Component: ProfilePage },
       { path: '*', Component: NotFoundPage },
     ],
   },
