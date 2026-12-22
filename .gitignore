@@ -23,7 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-# Environment files (only .env.example is shared)
+# Environment files (the two shared ones hold no secrets)
 .env
 .env.*
 !.env.example
+!.env.production

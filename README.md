@@ -2,6 +2,8 @@
 
 A medical appointment booking app built with React. Patients can find a doctor by name, specialty or day, then book, reschedule or cancel a clinic visit.
 
+**Live demo:** https://zeyadwaled25.github.io/medical-app-reactProject/
+
 ![Doctors page](screenshots/home.png)
 
 ## Features
@@ -102,7 +104,7 @@ The website runs on GitHub Pages:
 npm run deploy
 ```
 
-This builds the project and publishes `dist` to the `gh-pages` branch. json-server runs only on a local machine, so the published site uses a hosted API with the same endpoints. Its address is `VITE_API_BASE_URL` in `.env.production`.
+This builds the project and publishes `dist` to the `gh-pages` branch. json-server runs only on a local machine, so the published site uses [MockAPI](https://mockapi.io) with the same endpoints. Its address is `VITE_API_BASE_URL` in `.env.production`.
 
 ## Screenshots
 
