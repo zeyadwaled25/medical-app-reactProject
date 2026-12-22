@@ -7,7 +7,7 @@ const DoctorCard = ({ doctor }) => {
     <article className='flex flex-col rounded-lg border bg-card p-4'>
       <div className='flex gap-4'>
         <img
-          src={doctor.image}
+          src={`${import.meta.env.BASE_URL}${doctor.image}`}
           alt=''
           width='96'
           height='96'

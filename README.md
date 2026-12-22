@@ -67,6 +67,7 @@ The defaults work for local development. To use another API, copy `.env.example`
 | `npm run build`   | Create the production build in `dist`   |
 | `npm run preview` | Preview the production build            |
 | `npm run lint`    | Check the code with oxlint              |
+| `npm run deploy`  | Publish the website to GitHub Pages     |
 
 ## API
 
@@ -95,9 +96,13 @@ src/
 
 ## Deployment
 
-`render.yaml` describes both services for [Render](https://render.com): the website as a static site and json-server as a web service. In Render, choose **New > Blueprint** and select this repository.
+The website runs on GitHub Pages:
 
-On the free plan the API stops after 15 minutes without visits. The next visit takes about a minute to load, and the data returns to the contents of `db.json`.
+```bash
+npm run deploy
+```
+
+This builds the project and publishes `dist` to the `gh-pages` branch. json-server runs only on a local machine, so the published site uses a hosted API with the same endpoints. Its address is `VITE_API_BASE_URL` in `.env.production`.
 
 ## Screenshots
 

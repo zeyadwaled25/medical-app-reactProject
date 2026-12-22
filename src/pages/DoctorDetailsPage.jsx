@@ -32,7 +32,7 @@ const DoctorDetailsPage = () => {
 
       <div className='mx-auto grid max-w-6xl gap-8 px-4 pt-8 sm:px-6 md:grid-cols-[16rem_1fr] md:gap-12'>
         <img
-          src={doctor.image}
+          src={`${import.meta.env.BASE_URL}${doctor.image}`}
           alt={`Portrait of ${doctor.name}`}
           width='256'
           height='256'

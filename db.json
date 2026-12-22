@@ -6,7 +6,7 @@
       "specialty": "Cardiology",
       "clinic": "Shebin El Kom",
       "experienceYears": 14,
-      "image": "/doctors/1.svg",
+      "image": "doctors/1.svg",
       "description": "Follows high blood pressure, palpitations and heart failure, and explains every test before ordering it.",
       "workingDays": [
         "Sat",
@@ -27,7 +27,7 @@
       "specialty": "Pediatrics",
       "clinic": "Menouf",
       "experienceYears": 9,
-      "image": "/doctors/2.svg",
+      "image": "doctors/2.svg",
       "description": "Sees newborns to teenagers for vaccinations, growth checks and everyday childhood illness.",
       "workingDays": [
         "Sun",
@@ -49,7 +49,7 @@
       "specialty": "Dermatology",
       "clinic": "Shebin El Kom",
       "experienceYears": 11,
-      "image": "/doctors/3.svg",
+      "image": "doctors/3.svg",
       "description": "Treats acne, eczema and hair loss with routines that are simple enough to keep.",
       "workingDays": [
         "Sat",
@@ -69,7 +69,7 @@
       "specialty": "Orthopedics",
       "clinic": "Quesna",
       "experienceYears": 18,
-      "image": "/doctors/4.svg",
+      "image": "doctors/4.svg",
       "description": "Works with knee, back and shoulder pain, and with sports injuries that need a plan back to training.",
       "workingDays": [
         "Mon",
@@ -89,7 +89,7 @@
       "specialty": "Dentistry",
       "clinic": "Ashmoun",
       "experienceYears": 7,
-      "image": "/doctors/5.svg",
+      "image": "doctors/5.svg",
       "description": "Does fillings, root canals and cleaning, and takes extra time with patients who fear the dentist.",
       "workingDays": [
         "Sat",
@@ -110,7 +110,7 @@
       "specialty": "Neurology",
       "clinic": "Shebin El Kom",
       "experienceYears": 16,
-      "image": "/doctors/6.svg",
+      "image": "doctors/6.svg",
       "description": "Diagnoses migraine, epilepsy and nerve pain, and follows long term treatment.",
       "workingDays": [
         "Sun",
@@ -129,7 +129,7 @@
       "specialty": "Pediatrics",
       "clinic": "Berket El Sab",
       "experienceYears": 6,
-      "image": "/doctors/7.svg",
+      "image": "doctors/7.svg",
       "description": "Supports parents with feeding, sleep and allergy questions in the first years.",
       "workingDays": [
         "Sat",
@@ -150,7 +150,7 @@
       "specialty": "Ophthalmology",
       "clinic": "Menouf",
       "experienceYears": 13,
-      "image": "/doctors/8.svg",
+      "image": "doctors/8.svg",
       "description": "Checks eyesight, prescribes glasses and follows glaucoma and diabetic eye disease.",
       "workingDays": [
         "Tue",
@@ -170,7 +170,7 @@
       "specialty": "Dermatology",
       "clinic": "Quesna",
       "experienceYears": 5,
-      "image": "/doctors/9.svg",
+      "image": "doctors/9.svg",
       "description": "Focuses on skin allergies, pigmentation and mole checks for all ages.",
       "workingDays": [
         "Sun",
@@ -190,7 +190,7 @@
       "specialty": "Cardiology",
       "clinic": "Ashmoun",
       "experienceYears": 22,
-      "image": "/doctors/10.svg",
+      "image": "doctors/10.svg",
       "description": "Reads ECG and echo on the same visit and follows patients after heart procedures.",
       "workingDays": [
         "Tue",
@@ -209,7 +209,7 @@
       "specialty": "Dentistry",
       "clinic": "Shebin El Kom",
       "experienceYears": 10,
-      "image": "/doctors/11.svg",
+      "image": "doctors/11.svg",
       "description": "Fits braces and clear aligners for teenagers and adults, with monthly follow-up.",
       "workingDays": [
         "Sun",
@@ -229,7 +229,7 @@
       "specialty": "Orthopedics",
       "clinic": "Tala",
       "experienceYears": 12,
-      "image": "/doctors/12.svg",
+      "image": "doctors/12.svg",
       "description": "Treats fractures and joint stiffness, and plans physiotherapy after surgery.",
       "workingDays": [
         "Sat",

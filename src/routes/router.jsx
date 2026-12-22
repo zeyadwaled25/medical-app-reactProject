@@ -11,19 +11,22 @@ const AppointmentsPage = lazy(() => import('@/pages/AppointmentsPage'));
 const EditAppointmentPage = lazy(() => import('@/pages/EditAppointmentPage'));
 const ProfilePage = lazy(() => import('@/pages/ProfilePage'));
 
-export const router = createBrowserRouter([
-  {
-    // Layout route: App renders the navbar and an <Outlet /> for the page
-    path: '/',
-    Component: App,
-    children: [
-      { index: true, Component: DoctorsPage },
-      { path: 'doctors/:id', Component: DoctorDetailsPage },
-      { path: 'book', Component: BookAppointmentPage }, // optional: /book?doctorId=3
-      { path: 'appointments', Component: AppointmentsPage },
-      { path: 'appointments/:id/edit', Component: EditAppointmentPage },
-      { path: 'profile', Component: ProfilePage },
-      { path: '*', Component: NotFoundPage },
-    ],
-  },
-]);
+export const router = createBrowserRouter(
+  [
+    {
+      // Layout route: App renders the navbar and an <Outlet /> for the page
+      path: '/',
+      Component: App,
+      children: [
+        { index: true, Component: DoctorsPage },
+        { path: 'doctors/:id', Component: DoctorDetailsPage },
+        { path: 'book', Component: BookAppointmentPage }, // optional: /book?doctorId=3
+        { path: 'appointments', Component: AppointmentsPage },
+        { path: 'appointments/:id/edit', Component: EditAppointmentPage },
+        { path: 'profile', Component: ProfilePage },
+        { path: '*', Component: NotFoundPage },
+      ],
+    },
+  ],
+  { basename: import.meta.env.BASE_URL },
+);

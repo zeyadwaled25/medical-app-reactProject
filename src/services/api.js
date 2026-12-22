@@ -3,8 +3,7 @@ import axios from 'axios';
 // One Axios instance, so the base URL is written in a single place
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:3001',
-  // Long enough for the free hosting plan, which needs about a minute to wake up
-  timeout: 90000,
+  timeout: 15000,
 });
 
 // Response interceptor: turn technical errors into messages the user understands

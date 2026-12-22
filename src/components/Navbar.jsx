@@ -25,7 +25,7 @@ const Navbar = () => {
     <header className='bg-gauze'>
       <div className='mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6'>
         <Link to='/' className='flex items-center gap-2 text-xl title-wide'>
-          <img src='/favicon.svg' alt='' className='size-8' />
+          <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt='' className='size-8' />
           <span className='max-sm:sr-only'>Mawid</span>
         </Link>
 

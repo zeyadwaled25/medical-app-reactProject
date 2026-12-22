@@ -1,4 +1,3 @@
-import SlowServerNote from '@/components/SlowServerNote';
 import { Skeleton } from '@/components/ui/skeleton';
 
 // Same grid and card shape as the real list, so the page does not jump
@@ -6,7 +5,6 @@ const DoctorsSkeleton = () => {
   return (
     <div role='status'>
       <span className='sr-only'>Loading doctors...</span>
-      <SlowServerNote />
       <div className='grid gap-4 md:grid-cols-2 lg:grid-cols-3'>
         {[1, 2, 3, 4, 5, 6].map((number) => (
           <div key={number} className='rounded-lg border bg-card p-4'>
